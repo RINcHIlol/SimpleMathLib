@@ -1,0 +1,11 @@
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/bin/Debug/net9.0/SimpleMathLib.deps.json
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/bin/Debug/net9.0/SimpleMathLib.dll
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/bin/Debug/net9.0/SimpleMathLib.pdb
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/obj/Debug/net9.0/SimpleMathLib.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/obj/Debug/net9.0/SimpleMathLib.AssemblyInfoInputs.cache
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/obj/Debug/net9.0/SimpleMathLib.AssemblyInfo.cs
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/obj/Debug/net9.0/SimpleMathLib.csproj.CoreCompileInputs.cache
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/obj/Debug/net9.0/SimpleMathLib.dll
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/obj/Debug/net9.0/refint/SimpleMathLib.dll
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/obj/Debug/net9.0/SimpleMathLib.pdb
+/Users/rinchi/RiderProjects/SimpleMathLib/SimpleMathLib/obj/Debug/net9.0/ref/SimpleMathLib.dll
